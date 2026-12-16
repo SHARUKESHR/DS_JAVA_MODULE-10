@@ -21,8 +21,8 @@ To design and implement a java program to perform Breadth-First Search (BFS) tra
 ```java
 /*
 Program to perform Breadth-First Search (BFS) traversal on a city’s junction map represented as a graph
-Developed by: Harshini R
-Register Number: 212223220033
+Developed by: SHARUKESH R
+Register Number: 212223220106
 */
 ```
 ```
